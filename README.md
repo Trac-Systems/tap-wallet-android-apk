@@ -1,5 +1,5 @@
 ### TAP Wallet APK (Android)
 
-Download the latest APK for sideloading [from here](https://github.com/Trac-Systems/tap-wallet-android-apk/releases/latest) (current: [TAP-Wallet-1.0.33-11.apk](https://github.com/Trac-Systems/tap-wallet-android-apk/releases/download/1.0.33/TAP-Wallet-1.0.33-11.apk)).
+Download the latest APK for sideloading [from here](https://github.com/Trac-Systems/tap-wallet-android-apk/releases/latest) (current: [TAP-Wallet-1.0.34-13.apk](https://github.com/Trac-Systems/tap-wallet-android-apk/releases/download/1.0.34/TAP-Wallet-1.0.34-13.apk)).
 
 Read how to sideload APKs on Android [here](https://lifehacker.com/tech/how-to-sideload-android-apps).
